@@ -4,11 +4,11 @@ Gratis 2027 technische handleidingen (PDF + interactieve webtools) voor Samsung 
 
 | # | Merk & Officiële Website | Interactieve 2027 Portal (`*.pages.dev`) | Internet Archive PDF (DR 94) | Focus |
 |---|---|---|---|---|
-| 1 | [Smart IPTV Abonnementen](https://smartiptvabonnementen.nl/) | [2027 Portal](https://smartiptv-tizen-gids-2027.pages.dev/) | Zie Releases | Smart IPTV Samsung LG 2027 |
-| 2 | [IPTV Kopen 8K](https://iptvkopen8k.shop/) | [2027 Portal](https://iptv-8k-firestick-gids-2027.pages.dev/) | Zie Releases | IPTV Firestick 4K Max Nvidia Shield 2027 |
-| 3 | [Koop IPTV](https://koopiptv.shop/) | [2027 Portal](https://koopiptv-multischerm-2027.pages.dev/) | Zie Releases | IPTV meerdere schermen thuisnetwerk 2027 |
-| 4 | [IPTV Diamond Officieel](https://iptvdiamondofficieel.nl/) | [2027 Portal](https://diamond-kpn-glasvezel-2027.pages.dev/) | Zie Releases | KPN glasvezel Odido IPTV instellingen 2027 |
-| 5 | [IPTV Smart TV](https://iptvsmarttv.shop/) | [2027 Portal](https://smarttv-webos-ibo-2027.pages.dev/) | Zie Releases | IBO Player Pro LG OLED Philips TV 2027 |
+| 1 | [Smart IPTV Abonnementen](https://smartiptvabonnementen.nl/) | [2027 Portal](https://smartiptv-tizen-gids-2027.pages.dev/) | [PDF op Archive.org](https://archive.org/details/smartiptv-tizen-gids-2027-handleiding-nl) | Smart IPTV Samsung LG 2027 |
+| 2 | [IPTV Kopen 8K](https://iptvkopen8k.shop/) | [2027 Portal](https://iptv-8k-firestick-gids-2027.pages.dev/) | [PDF op Archive.org](https://archive.org/details/iptv-8k-firestick-gids-2027-handleiding-nl) | IPTV Firestick 4K Max Nvidia Shield 2027 |
+| 3 | [Koop IPTV](https://koopiptv.shop/) | [2027 Portal](https://koopiptv-multischerm-2027.pages.dev/) | [PDF op Archive.org](https://archive.org/details/koopiptv-multischerm-2027-handleiding-nl) | IPTV meerdere schermen thuisnetwerk 2027 |
+| 4 | [IPTV Diamond Officieel](https://iptvdiamondofficieel.nl/) | [2027 Portal](https://diamond-kpn-glasvezel-2027.pages.dev/) | [PDF op Archive.org](https://archive.org/details/diamond-kpn-glasvezel-2027-handleiding-nl) | KPN glasvezel Odido IPTV instellingen 2027 |
+| 5 | [IPTV Smart TV](https://iptvsmarttv.shop/) | [2027 Portal](https://smarttv-webos-ibo-2027.pages.dev/) | [PDF op Archive.org](https://archive.org/details/smarttv-webos-ibo-2027-handleiding-nl) | IBO Player Pro LG OLED Philips TV 2027 |
 | 6 | [IPTV Totaal Officieel](https://iptvtotaalofficieel.shop/) | [2027 Portal](https://iptvtotaal-ziggo-epg-2027.pages.dev/) | Zie Releases | Ziggo IPTV Hot IPTV EPG gids 2027 |
 | 7 | [Nederlands IPTV](https://nederlandsiptv.store/) | [2027 Portal](https://nederlandsiptv-eredivisie-2027.pages.dev/) | Zie Releases | Eredivisie Formule 1 50fps IPTV 2027 |
 | 8 | [De Beste IPTV NL](https://debesteiptvnl.shop/) | [2027 Portal](https://debesteiptv-tivimate-2027.pages.dev/) | Zie Releases | TiviMate Pro foutcode 403 458 oplossen 2027 |
